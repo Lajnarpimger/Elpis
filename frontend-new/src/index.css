@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-peace-bg text-slate-700 antialiased selection:bg-peace-primary/10;
+        font-family: 'Outfit', sans-serif;
+    }
+
+    /* 🌿 Unhurried Motion */
+    * {
+        @apply transition-all duration-500 ease-out;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        @apply font-semibold tracking-tight;
+    }
+
+    /* Breathing space */
+    input,
+    button {
+        @apply rounded-xl outline-none ring-peace-primary/20;
+    }
+}
+
+@layer components {
+    .glass {
+        @apply backdrop-blur-md bg-white/70 border border-white/20 shadow-sm shadow-slate-200/50;
+    }
+
+    .card-hover {
+        @apply hover:shadow-xl hover:shadow-slate-200/40 hover:-translate-y-1;
+    }
+}
+
+/* Scrollbar styling for a cleaner look */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-slate-200 rounded-full hover:bg-slate-300;
+}
